@@ -1,4 +1,4 @@
-# 🧪 Trace Minerals Product Scrape
+# 🧪 Trace Minerals Product Scraper
 
 A Python-based web scraper for extracting structured product data from the Trace Minerals website using the Shopify JSON API. This tool gathers information such as product name, price, description, categories, and product URLs, and saves it in a structured JSON file for downstream processing or analysis.
 
